@@ -309,11 +309,143 @@ print(profit)"""
 
 
 
-lst = [5, 2, 8, 1, 9, 3]
+# lst = [5, 2, 8, 1, 9, 3]
 
-for i in range(len(lst)):
-    for j in range(i + 1, len(lst)):
-        if lst[i] > lst[j]:
-            lst[i], lst[j] = lst[j], lst[i]
+# for i in range(len(lst)):
+#     for j in range(i + 1, len(lst)):
+#         if lst[i] > lst[j]:
+#             lst[i], lst[j] = lst[j], lst[i]
 
-print(lst)                                       
+# print(lst) 
+
+
+
+# n = int(input("Enter the number of elements: "))
+
+# lst = []
+
+# for i in range(n):
+#     num = int(input("Enter a number: "))
+#     lst.append(num)
+
+# for i in range(len(lst)):
+#     for j in range(i + 1, len(lst)):
+#         if lst[i] > lst[j]:
+#             lst[i], lst[j] = lst[j], lst[i]
+
+# print("Ascending order:", lst)
+
+
+
+# rows = 3
+# cols = 3
+# l = []
+# for i in range(cols):
+#     row = []
+#     for j in range(rows):
+#         row.append(int(input()))
+        
+#     l.append(row)
+# print(l)
+# t = []
+# for i in range(cols):
+#     r = []
+#     for j in range(rows):
+#         r.append(l[j][i])
+#     t.append(r)
+# print(t)
+
+
+
+
+# rows = int(input())
+# cols = int(input())
+# tree = int(input())
+# l = []
+# temp1 = 1 
+# for i in range(rows):
+#     #temp2 = temp1
+#     row = []
+#     for j in range(cols):
+#         row.append(temp1)
+#         temp1 += 1
+# #temp2 += r   
+#     l.append(row)
+# print(l)
+   
+# if tree in l[1]:
+#     print("Mango tree")
+# else:
+#     print("Not a mango tree") 
+
+
+
+# row1 = int(input("Enter row1 size:"))
+# col1 = int(input("Enter col1 size:"))
+# row2 = int(input("Enter row2 size:"))
+# col2 = int(input("Enter col2 size:"))
+# l1 = []
+# l2 = []
+# for i in range(row1):
+#     r1 = []
+#     for j in range(col1):
+#         r1.append(int(input()))
+#     l1.append(r1)
+# print(l1)    
+# for i in range(row2):
+#     r2 = []
+#     for j in range(col2):
+#         r2.append(int(input()))
+#     l2.append(r2)
+# print(l2)
+# if row1 == row2 and col1 == col2:
+#     result = []
+#     for i in range(row1):
+#         r =[]
+#         for j in range(col1):
+#             r.append(l1[i][j] + l2[i][j])
+#         result.append(r)
+#     print(result)
+    
+# else:
+#     print("Matrix addition not possible")  
+
+
+
+row1 = int(input("Enter row1 size:"))
+col1 = int(input("Enter col1 size:"))
+row2 = int(input("Enter row2 size:"))
+col2 = int(input("Enter col2 size:"))
+l1 = []
+l2 = []
+for i in range(row1):
+    r1 = []
+    for j in range(col1):
+        r1.append(int(input()))
+    l1.append(r1)
+print(l1)    
+for i in range(row2):
+    r2 = []
+    for j in range(col2):
+        r2.append(int(input()))
+    l2.append(r2)
+print(l2)
+if col1 == row2:
+    result = []
+    for i in range(row1):
+        r =[]
+        for j in range(col2):
+            total = 0
+            for k in range(col1):
+                total += l1[i][k] * l2[k][j]
+            r.append(total)
+        result.append(r)
+    print(result)
+    
+else:
+    print("Matrix multiplication not possible")  
+
+
+           
+
+
