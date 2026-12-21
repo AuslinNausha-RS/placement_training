@@ -412,40 +412,126 @@ print(profit)"""
 
 
 
-row1 = int(input("Enter row1 size:"))
-col1 = int(input("Enter col1 size:"))
-row2 = int(input("Enter row2 size:"))
-col2 = int(input("Enter col2 size:"))
-l1 = []
-l2 = []
-for i in range(row1):
-    r1 = []
-    for j in range(col1):
-        r1.append(int(input()))
-    l1.append(r1)
-print(l1)    
-for i in range(row2):
-    r2 = []
-    for j in range(col2):
-        r2.append(int(input()))
-    l2.append(r2)
-print(l2)
-if col1 == row2:
-    result = []
-    for i in range(row1):
-        r =[]
-        for j in range(col2):
-            total = 0
-            for k in range(col1):
-                total += l1[i][k] * l2[k][j]
-            r.append(total)
-        result.append(r)
-    print(result)
+# row1 = int(input("Enter row1 size:"))
+# col1 = int(input("Enter col1 size:"))
+# row2 = int(input("Enter row2 size:"))
+# col2 = int(input("Enter col2 size:"))
+# l1 = []
+# l2 = []
+# for i in range(row1):
+#     r1 = []
+#     for j in range(col1):
+#         r1.append(int(input()))
+#     l1.append(r1)
+# print(l1)    
+# for i in range(row2):
+#     r2 = []
+#     for j in range(col2):
+#         r2.append(int(input()))
+#     l2.append(r2)
+# print(l2)
+# if col1 == row2:
+#     result = []
+#     for i in range(row1):
+#         r =[]
+#         for j in range(col2):
+#             total = 0
+#             for k in range(col1):
+#                 total += l1[i][k] * l2[k][j]
+#             r.append(total)
+#         result.append(r)
+#     print(result)
     
-else:
-    print("Matrix multiplication not possible")  
+# else:
+#     print("Matrix multiplication not possible")  
 
 
+
+
+# r = int(input())
+# m = []
+# for i in range(r):
+#     c = int(input())
+#     l = []
+#     for j in range(c):
+#         l.append(int(input()))
+#     m.append(l)
+# for i in m:
+#     for j in i:
+#         print(j)
+# print(m)               
+
+
+# str = "I love you!!"
+# rev = ""
+# if "you" in str:
+#     print("True")
+# for i in range(len(str)-1,-1,-1):
+#     rev = rev + str[i]
+# print(rev)
+
+
+
+# str = "This is python batch"
+# l = str.split()
+# print(len(l))
+# v = "AEIOUaeiou"
+# for i in range(len(l)):
+#     count = 0
+#     for j in l[i]:
+#         if j in v:
+#             count += 1
+#     print(count)
+
+# a = int(input())
+# print(chr(a))
+# print(ord("A"))
+# print(str(a))
+
+
+
+# str = "This is python batch"
+# vowels = "AEIOUaeiou"
+# while " " != str:
+#     count = 0
+#     for i in range(len(str)):
+#         count += 1
+
+
+
+
+s = "This is python pool"
+l = []
+word = ""
+
+for i in range(len(s)):
+    if s[i] != " ":
+        word = word + s[i]
+    else:
+        l.append(word)
+        word = ""
+
+# Append the last word
+if word != "":
+    l.append(word)
+
+print("No. of words:", len(l))
+
+vowels = "AEIOUaeiou"
+
+for i in range(len(l)):
+    count = 0
+    for j in l[i]:
+        if j in vowels:
+            count += 1
+    print(l[i], ":", count)
+
+     
+
+
+    
+
+    
            
 
 
