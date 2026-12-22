@@ -500,38 +500,178 @@ print(profit)"""
 
 
 
-s = "This is python pool"
-l = []
-word = ""
+# s = "This is python pool"
+# l = []
+# word = ""
 
-for i in range(len(s)):
-    if s[i] != " ":
-        word = word + s[i]
-    else:
-        l.append(word)
-        word = ""
+# for i in range(len(s)):
+#     if s[i] != " ":
+#         word = word + s[i]
+#     else:
+#         l.append(word)
+#         word = ""
 
-# Append the last word
-if word != "":
-    l.append(word)
+# # Append the last word
+# if word != "":
+#     l.append(word)
 
-print("No. of words:", len(l))
+# print("No. of words:", len(l))
 
-vowels = "AEIOUaeiou"
+# vowels = "AEIOUaeiou"
 
-for i in range(len(l)):
-    count = 0
-    for j in l[i]:
-        if j in vowels:
-            count += 1
-    print(l[i], ":", count)
-
-     
+# for i in range(len(l)):
+#     count = 0
+#     for j in l[i]:
+#         if j in vowels:
+#             count += 1
+#     print(l[i], ":", count)
 
 
-    
 
-    
-           
+# str = input("Enter the password:")
+# n = "1 2 3 4 5 6 7 8 9 0"
+# c1 = "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z"
+# c2 = "a b c d e f g h i j k l m n o p q r s t u v w x y z"
 
+
+
+# password = input("Enter password: ")
+
+# upper = 0
+# lower = 0
+# digit = 0
+# special = 0
+
+# for ch in password:
+#     if ch >= 'A' and ch <= 'Z':
+#         upper += 1
+#     elif ch >= 'a' and ch <= 'z':    
+#         lower += 1
+#     elif ch >= '0' and ch <= '9':
+#         digit += 1
+#     else:
+#         special += 1
+# if len(password) >= 8 and upper > 0 and lower > 0 and digit > 0 and special > 0:
+#     print("Valid Password")
+# else:
+#     print("Invalid Password")
+#     if len(password) < 8:
+#         print("Password must be at least 8 characters long.")
+#     if upper == 0:
+#         print("Password must contain at least one uppercase letter.")
+#     if lower == 0:
+#         print("Password must contain at least one lowercase letter.")
+#     if digit == 0:
+#         print("Password must contain at least one digit.")
+#     if special == 0:
+#         print("Password must contain at least one special character.") 
+
+
+
+# st1 = {"Name" : "Auslin", "Age" : 20}
+# print(st1)
+# st1["Age"] = 19
+# print(st1)
+# st1.update({"marks": 70})
+# print(st1)
+
+# set1 = {1,2,3}
+# set2 = {2,3,4}
+# s1 = set1.union(set2)
+# print(s1)
+# s2 = set1.intersection(set2)
+# print(s2)
+# s3 = set1.difference(set2)
+# print(set2)
+
+
+# d1 = {}
+# pairs = int(input())
+# for i in range(pairs):
+#     key = input()
+#     value = input()
+#     d1[key] = value 
+# print(d1)
+
+
+# d1 = {}
+# pairs = int(input())
+# for i in range(pairs):
+#     d2 = {}
+#     valueCount = int(input())
+#     for j in range(valueCount):
+#         key = input()
+#         value = input()
+        
+
+
+n = int(input())
+for i in range(1, n + 1):
+    for j in range(1, n - i + 1):
+        print(" ", end = "")
+    for k in range(1,i + 1):
+        print("*", end = "")
+    print() 
+
+
+
+ n = int(input())
+for i in range(0, n):
+  for j in range(0, i+1):
+    print("*", end = "")
+  print()  
+for i in range(n - 1, 0 , -1):
+  for j in range(1, i+1):
+    print("*", end = "")
+  print()    
+
+
+
+n = int(input())
+for i in range(n, 0, -1):
+    for j in range(n - i):
+        print(" ", end="")
+    for k in range(2 * i - 1):
+        print("*", end="")
+    print()
+for i in range(2, n + 1):
+    for j in range(n - i):
+        print(" ", end="")
+    for k in range(2 * i - 1):
+        print("*", end="")
+    print() 
+
+
+
+
+n = int(input())
+for i in range(n, 0, -1):
+  for j in range(0, n - i):
+    print(" ", end = "")
+  for k in range(0, i):
+    print("*", end = "")
+  print()
+for i in range(2, n+1):
+  for j in range(0, n - i):
+    print(" ", end = "")
+  for k in range(0, i):
+    print("*", end = "")
+  print()    
+
+
+
+
+n = int(input())
+for i in range(0,n+1):
+  for j in range(0, n - i):
+    print(" ", end = "")
+  for k in range(0, 2*i-1):
+    print("*", end = "")
+  print()
+for i in range(n-1, 0, -1):
+  for j in range(0, n-i):
+    print(" ", end = "")
+  for k in range(0, 2*i-1):
+    print("*", end = "")
+  print()                     
 
