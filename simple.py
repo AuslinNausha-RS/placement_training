@@ -605,73 +605,144 @@ print(profit)"""
         
 
 
-n = int(input())
-for i in range(1, n + 1):
-    for j in range(1, n - i + 1):
-        print(" ", end = "")
-    for k in range(1,i + 1):
-        print("*", end = "")
-    print() 
+# n = int(input())
+# for i in range(1, n + 1):
+#     for j in range(1, n - i + 1):
+#         print(" ", end = "")
+#     for k in range(1,i + 1):
+#         print("*", end = "")
+#     print() 
 
 
 
- n = int(input())
-for i in range(0, n):
-  for j in range(0, i+1):
-    print("*", end = "")
-  print()  
-for i in range(n - 1, 0 , -1):
-  for j in range(1, i+1):
-    print("*", end = "")
-  print()    
+#  n = int(input())
+# for i in range(0, n):
+#   for j in range(0, i+1):
+#     print("*", end = "")
+#   print()  
+# for i in range(n - 1, 0 , -1):
+#   for j in range(1, i+1):
+#     print("*", end = "")
+#   print()    
 
 
 
-n = int(input())
-for i in range(n, 0, -1):
-    for j in range(n - i):
-        print(" ", end="")
-    for k in range(2 * i - 1):
-        print("*", end="")
-    print()
-for i in range(2, n + 1):
-    for j in range(n - i):
-        print(" ", end="")
-    for k in range(2 * i - 1):
-        print("*", end="")
-    print() 
-
-
-
-
-n = int(input())
-for i in range(n, 0, -1):
-  for j in range(0, n - i):
-    print(" ", end = "")
-  for k in range(0, i):
-    print("*", end = "")
-  print()
-for i in range(2, n+1):
-  for j in range(0, n - i):
-    print(" ", end = "")
-  for k in range(0, i):
-    print("*", end = "")
-  print()    
+# n = int(input())
+# for i in range(n, 0, -1):
+#     for j in range(n - i):
+#         print(" ", end="")
+#     for k in range(2 * i - 1):
+#         print("*", end="")
+#     print()
+# for i in range(2, n + 1):
+#     for j in range(n - i):
+#         print(" ", end="")
+#     for k in range(2 * i - 1):
+#         print("*", end="")
+#     print() 
 
 
 
 
-n = int(input())
-for i in range(0,n+1):
-  for j in range(0, n - i):
-    print(" ", end = "")
-  for k in range(0, 2*i-1):
-    print("*", end = "")
-  print()
-for i in range(n-1, 0, -1):
-  for j in range(0, n-i):
-    print(" ", end = "")
-  for k in range(0, 2*i-1):
-    print("*", end = "")
-  print()                     
+# n = int(input())
+# for i in range(n, 0, -1):
+#   for j in range(0, n - i):
+#     print(" ", end = "")
+#   for k in range(0, i):
+#     print("*", end = "")
+#   print()
+# for i in range(2, n+1):
+#   for j in range(0, n - i):
+#     print(" ", end = "")
+#   for k in range(0, i):
+#     print("*", end = "")
+#   print()    
 
+
+
+
+# n = int(input())
+# for i in range(0,n+1):
+#   for j in range(0, n - i):
+#     print(" ", end = "")
+#   for k in range(0, 2*i-1):
+#     print("*", end = "")
+#   print()
+# for i in range(n-1, 0, -1):
+#   for j in range(0, n-i):
+#     print(" ", end = "")
+#   for k in range(0, 2*i-1):
+#     print("*", end = "")
+#   print()                     
+
+
+
+
+# n = int(input())
+# for i in range(0, n):
+#     for j in range(0,n):
+#       if i == j:
+#           print("#", end = "")
+#       elif i + j == n - 1:
+#         print("#", end = "")
+#       elif i == 0 or i == n-1 or j == 0 or j == n-1:
+#         print("*", end = "")  
+#       else:
+#         print(" ", end = "")
+#     print()      
+    
+
+# x = int(input())
+# y = int(input())
+# def type():
+#   z = x + y
+#   print(z)
+# type()
+
+# num = int(input())
+# def type(n):
+#   square = num * num
+#   temp = square
+#   total = 0
+#   while temp > 0:
+#     digit = temp % 10
+#     total += digit
+#     temp //= 10
+#   if total == n:
+#     print("Neon number")
+#   else:
+#     print("Not a neon number") 
+# type(num)  
+
+
+# def add(a, b):
+#   print("Sum = ", a + b)
+# add(10, 20)  
+
+
+# def add(a, b):
+#   print("Sum = ", a + b)
+# add(b = 20, a = 10)
+
+
+# def add(* args):
+#   sum = 0
+#   for i in args:
+#     sum += i
+#   print("Sum = ", sum)
+# add(10, 20, 30, 40)
+
+
+# def add(a, b = 10):
+#   print("Sum = ", a + b)
+# add(20)
+
+
+def add(* args):
+  duplicate = []
+  for i in args:
+    if i in duplicate:
+      print(i)
+    else:
+      duplicate += [i]
+add(10, 20, 30, 40, 10, 20)      
