@@ -738,11 +738,465 @@ print(profit)"""
 # add(20)
 
 
-def add(* args):
-  duplicate = []
-  for i in args:
-    if i in duplicate:
-      print(i)
-    else:
-      duplicate += [i]
-add(10, 20, 30, 40, 10, 20)      
+# def add(* args):
+#   duplicate = []
+#   for i in args:
+#     if i in duplicate:
+#       print(i)
+#     else:
+#       duplicate += [i]
+# add(10, 20, 30, 40, 10, 20) 
+
+
+
+# n = int(input())
+
+# for i in range(1, n + 1):
+#     for j in range(1, i + 1):
+#         if j == 1 or j == i or i == n:
+#             print("*", end=" ")
+#         else:
+#             print(" ", end=" ")
+#     print()
+
+
+
+# str = input("Enter a string: ")
+# vowels = "AEIOUaeiou"
+# consonants = "BCDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyz"
+# digit = "0123456789"
+
+# def type(str):
+#     vowel_count = 0
+#     consonant_count = 0
+#     digit_count = 0
+#     for ch in str:
+#         if ch in vowels:
+#             vowel_count += 1
+#         if ch in consonants:
+#             consonant_count += 1
+#         if ch in digit:
+#             digit_count += 1
+#     return vowel_count, consonant_count, digit_count    
+        
+# print(type(str))
+
+
+
+# def details(** kargs):
+#     for key, value in kargs.items():
+#         print(key, ":", value)
+# print(details(student = "Auslin", age = 20, marks = 70))
+
+
+# def details(**kwargs):
+#     for key, value in kwargs.items():
+#         print(key, ":", value)
+
+# name = input("Enter your name: ")
+# age = input("Enter your age: ")
+# course = input("Enter your course: ")
+
+# details(name=name, age=age, course=course)
+
+
+
+# num = int(input())
+# def fact(num):
+#     if num == 1:
+#         return 1
+#     else:
+#         return num * fact(num - 1)
+# print(fact(num))
+
+
+
+
+# def fibonacci(n):
+#     if n <= 1:
+#         return n
+#     else:
+#         return fibonacci(n-1) + fibonacci(n-2)
+# n = int(input("Enter the number of terms: "))
+# for i in range(n):
+#     print(fibonacci(i), end=" ")
+
+
+
+# def fibonacci(a, b, n):
+#     if n == 0:
+#         return
+#     print(a, end=" ")
+#     fibonacci(b, a + b, n - 1)
+# n = int(input("Enter the number of terms: "))
+# fibonacci(0, 1, n)
+
+
+
+# class Forms:
+#     name = " " 
+#     roll_no = 0
+#     def football(self):
+#         print("Player")
+#     def marks(self):
+#         print("Mark")
+# s1 = Forms()
+# s2 = Forms()
+# s1.name = "Auslin"
+# s2.roll_no = 20
+# s1.football()
+# s2.marks()
+# print(s1.name)
+# print(s2.roll_no)
+
+
+# class Details:
+#      name = " "
+#      roll_no = 0
+#      dept = " "
+#      marks = 0
+#      def ph_no(self):
+#          print("Phone number")
+# s1 = Details()
+# s2 = Details()
+# s3 = Details()
+# s1.name = "Auslin"
+# s2.roll_no = 20
+# s3.dept = "Computer Science"
+# s1.marks = 70
+# s2.ph_no()
+# print(s1.name)
+# print(s2.roll_no)
+# print(s3.dept)
+# print(s1.marks)
+
+
+
+# class Student:
+#     name = " "
+#     roll_no = 0
+#     def details(self):
+#         print(self.name, self.roll_no)
+# s1 = Student()
+# s2 = Student()
+# s1.name = input("Enter name:")
+# s1.roll_no = int(input("Enter roll number:"))
+# s2.name = input("Enter name:")
+# s2.roll_no = int(input("Enter roll number:"))
+# s1.details()
+# s2.details()
+
+
+# class Student:
+#     name = " "
+#     roll_no = 0
+#     def details(self):
+#         print(self.name, self.roll_no)
+#     def get_values(self, n, r):
+#         self.name = n
+#         self.roll_no = r
+# s1 = Student()
+# s2 = Student()
+# s1.get_values("Alice", 1)
+# s2.get_values("Bob", 2)
+# s1.details()
+# s2.details() 
+
+
+
+
+# class Student:
+#     def __init__(self, name, roll_no):
+#         self.name = name
+#         self.roll_no = roll_no
+
+#     def display(self):
+#         print("Name:", self.name)
+#         print("Roll No:", self.roll_no)
+
+# s1 = Student("Auslin", 20)
+# s1.display()
+
+
+
+
+# import copy
+
+# l1 = [[10, 20], [30, 40]]
+
+# l2 = copy.copy(l1)
+
+# l2[0][0] = 100
+
+# print("Original:", l1)
+# print("Copied:", l2)
+
+
+
+
+
+# import copy
+
+# class Student:
+#     def __init__(self, marks):
+#         self.marks = marks
+
+# s1 = Student([[80, 90], [70, 85]])
+
+# s2 = Student(copy.copy(s1.marks))
+
+# s2.marks[0][0] = 100
+
+# print("Original:", s1.marks)
+# print("Copied:", s2.marks)
+
+
+
+# class Student:
+
+#     def __init__(self):
+#         self.name = input("Enter your name: ")
+#         self.age = int(input("Enter your age: "))
+
+#     def display(self):
+#         print("Name:", self.name)
+#         print("Age:", self.age)
+
+
+# s1 = Student()
+# s1.display()
+
+# ====================Protected variables=======================
+
+# class Details:
+#     def __init__(self, a, m):
+#         self._age = a
+#         self._marks = m
+#     def display(self):
+#         print("Age:", self._age)
+#         print("Marks:", self._marks)
+# s1 = Details(20, 70)
+# s1.display()            
+
+
+
+# ==================private variables=====================
+
+# class Details:
+#     def __init__(self,a,m):
+#         self.__age = a
+#         self.__marks = m
+#     def getage(self):
+#         return self.__age
+#     def setage(self, a):
+#         self.__age = a    
+# s1 = Details(20,70)
+# result = s1.getage()
+# print(result) 
+# s1.setage(19)
+# result = s1.getage()
+# print(result)          
+
+
+
+# class College():
+#     def __init__(self):
+#         self.student = int(input("No.of students:"))
+#         self.faculty = int(input("No.of faculty:"))
+#         self.classroom = int(input("No.of classrooms:"))
+#         self.__expense = int(input("Expense:"))
+#         self.__fees = int(input("Fees:"))
+#     def getvalues(self):
+#         return self.__expense, self.__fees
+#     def setvalues(self, e, f):
+#         self.__expense = e
+#         self.__fees = f
+#     def display(self):
+#         print("No.of students:",self.student)
+#         print("No.of faculty:",self.faculty)
+#         print("No.of classroom:",self.classroom)
+            
+# s1 = College()
+# result = s1.getvalues()
+# print(result)
+# s1.setvalues(1000000, 2000000)
+# result = s1.getvalues()
+# print(result)
+# s1.display() 
+
+#===============Calling by its class name==============
+# class Form:
+#     name = "Auslin"
+#     def display(self):
+#         print(self.name)
+# print(Form.name)
+
+
+#============can print private variable outside the class===============
+
+# class Details:
+#     def __init__(self, a, m):
+#         self.__age = a
+#         self.__marks = m
+#     def getvalue(self):
+#         return self.__age
+# s1 = Details(20,70)
+# print(s1._Details__age)
+# print(s1._Details__marks)          
+
+#=============Single Inheritance=============
+
+# class Parent:
+#     mobile = 1
+#     house = 2
+#     def work(self):
+#         print("Have work")
+# class Child(Parent):
+#     name = "Auslin"
+#     def clg(self):
+#         print("Pursuing")
+# p1 = Parent()
+# c1 = Child()
+# print(c1.house)
+
+
+# ================Multiple Inheritance==============
+
+# class Father:
+#     def father_name(self):
+#         print("Father: Raj")
+
+# class Mother:
+#     def mother_name(self):
+#         print("Mother: Priya")
+
+# class Child(Father, Mother):
+#     def child_name(self):
+#         print("Child: Auslin")
+
+# obj = Child()
+# obj.father_name()
+# obj.mother_name()
+# obj.child_name()
+
+
+# ==============Multilevel inheritance================
+
+# class Grandparent:
+#     def house(self):
+#         print("Grandparent has a house")
+
+# class Parent(Grandparent):
+#     def car(self):
+#         print("Parent has a car")
+
+# class Child(Parent):
+#     def bike(self):
+#         print("Child has a bike")
+
+# obj = Child()
+# obj.house()
+# obj.car()
+# obj.bike()
+
+
+# ================Hierarchial inheritance=================
+
+# class Parent:
+#     def display(self):
+#         print("This is the parent class")
+
+# class Child1(Parent):
+#     def show1(self):
+#         print("This is child 1")
+
+# class Child2(Parent):
+#     def show2(self):
+#         print("This is child 2")
+
+# obj1 = Child1()
+# obj2 = Child2()
+
+# obj1.display()
+# obj1.show1()
+
+# obj2.display()
+# obj2.show2()
+
+
+# ==================Hybrid inheritance================
+
+# class A:
+#     def display(self):
+#         print("This is class A")
+
+# class B(A):
+#     def show(self):
+#         print("This is class B")
+
+# class C(A):
+#     def print_data(self):
+#         print("This is class C")
+
+# class D(B, C):
+#     def result(self):
+#         print("This is class D")
+
+# obj = D()
+
+# obj.display()
+# obj.show()
+# obj.print_data()
+# obj.result()
+
+
+
+
+# class BankAccount:
+#     def __init__(self, a, b):
+#         self.__accountNumber = a
+#         self.__balance = b
+#     def getvalues(self):
+#         return self.__accountNumber, self.__balance
+#     def setvalues(self, x, y):
+#         self.__accountNumber = x
+#         self.__balance = y    
+#     def deposit(self, amount):
+#         self.__balance += amount
+#     def withdraw(self, amount):
+#         if amount <= self.__balance:
+#             self.__balance -= amount
+#         else:
+#             print("Insufficient balance")
+# class SavingAccount(BankAccount):
+
+#     def __init__(self, a, b, i):
+#         super().__init__(a, b)
+#         self.interestRate = i
+
+#     def calculatorInterest(self):
+#         account, balance = self.getvalues()
+#         interest = (balance * self.interestRate) / 100
+#         print("Interest:", interest)
+
+# s1 = SavingAccount(12345678, 4000, 5)
+# s1.deposit(2000)
+# s1.withdraw(500)
+# print("Account Number:", s1.getvalues()[0])
+# print("Balance:", s1.getvalues()[1])
+# s1.calculatorInterest()
+
+
+
+
+class Parent:
+    def display(self):
+        print("This is Parent class")
+class Child(Parent):
+    def display(self):
+        print("This is Child class")
+p1 = Parent()
+c1 = Child()
+p1.display()
+c1.display()
+
